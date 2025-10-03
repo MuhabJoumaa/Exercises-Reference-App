@@ -1,0 +1,10 @@
+C:\Users\muhab\source\Workspaces\Рабочая область\ExercisesReferenceApp\ExercisesReferenceApp\bin\Debug\ExercisesReferenceApp.exe.config
+C:\Users\muhab\source\Workspaces\Рабочая область\ExercisesReferenceApp\ExercisesReferenceApp\bin\Debug\ExercisesReferenceApp.exe
+C:\Users\muhab\source\Workspaces\Рабочая область\ExercisesReferenceApp\ExercisesReferenceApp\bin\Debug\ExercisesReferenceApp.pdb
+C:\Users\muhab\source\Workspaces\Рабочая область\ExercisesReferenceApp\ExercisesReferenceApp\obj\Debug\ExercisesReferenceApp.csproj.AssemblyReference.cache
+C:\Users\muhab\source\Workspaces\Рабочая область\ExercisesReferenceApp\ExercisesReferenceApp\obj\Debug\ExercisesReferenceApp.Form1.resources
+C:\Users\muhab\source\Workspaces\Рабочая область\ExercisesReferenceApp\ExercisesReferenceApp\obj\Debug\ExercisesReferenceApp.Properties.Resources.resources
+C:\Users\muhab\source\Workspaces\Рабочая область\ExercisesReferenceApp\ExercisesReferenceApp\obj\Debug\ExercisesReferenceApp.csproj.GenerateResource.cache
+C:\Users\muhab\source\Workspaces\Рабочая область\ExercisesReferenceApp\ExercisesReferenceApp\obj\Debug\ExercisesReferenceApp.csproj.CoreCompileInputs.cache
+C:\Users\muhab\source\Workspaces\Рабочая область\ExercisesReferenceApp\ExercisesReferenceApp\obj\Debug\ExercisesReferenceApp.exe
+C:\Users\muhab\source\Workspaces\Рабочая область\ExercisesReferenceApp\ExercisesReferenceApp\obj\Debug\ExercisesReferenceApp.pdb
